@@ -1,0 +1,24 @@
+dict={1:'hi',2:'hlo',3:'bye',4:'see you soon'}
+print(dict)
+d1={1:'mon',2:'tue',3:'wed',4:'thur'}
+print(d1)
+d2=eval(input('Enter a dictionary number:'))
+print(d2)
+print(d2[4]('name'))
+print(dict[1])
+print(d1.get(2))
+print('dict is equal to d1',dict==d1)
+print(3 in dict)
+print(list(dict.values()))
+print(list(d1.items()))
+dict[5]='Tanu'
+print(dict)
+del d1[4]
+print(d1)
+new_dict=dict.copy()
+print('Original Dict',dict)
+print('copied Dict',new_dict)
+d2.pop(4)
+print(d2)
+d1.clear()
+print(d1)
